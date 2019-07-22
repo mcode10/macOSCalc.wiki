@@ -1,8 +1,10 @@
 ## Versioning ##
 
-1.0- The first functional build. It has the same functionality as the iOS Calculator. The current build.
+1.0- The first functional build. It has the same functionality as the iOS Calculator.
 
-1.1- In the works. Expected to be able to convert between C° and F°.
+1.1- Adds the feature to convert between C° and F°. The current build.
+
+1.2- I originally was going to add a help window, but I have been sidetracked.
 
 ## Copyright Statement ##
 
