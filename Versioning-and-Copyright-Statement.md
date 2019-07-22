@@ -4,7 +4,7 @@
 
 1.1- Adds the feature to convert between C° and F°. The current build.
 
-1.2- I originally was going to add a help window, but I have been sidetracked.
+1.2- I originally was going to add a help window, but I have been sidetracked. I found a bug involving Dark Mode. I haven't tried it till now, since I didn't upgrade to macOS Mojave. This will occupy 1.2.
 
 ## Copyright Statement ##
 
